@@ -31,7 +31,6 @@ Dependencies: djangorestframework, django-filter, pillow (for image uploads)
    
 git clone https://github.com/Johhannn/aventus.git
 
-cd employee-crud-api
 
 2️. Create a Virtual Environment
 python -m venv venv
